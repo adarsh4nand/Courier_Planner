@@ -2,7 +2,8 @@
 
 **Course:** Design & Analysis of Algorithms (ETCCDA302)  
 **Program:** B.Tech CSE & Specializations, K.R. Mangalam University, Gurugram  
-**Faculty:** Dr. Ruchika Bhakar 
+**Faculty:** Dr. Ruchika Bhakar   
+
 **Team Members:**  
 - Adarsh Anand - 2501730393 (Project Lead, Phase 1 & 5)  
 - Rahul Kumar - 2501730394 (Phase 2: Sorting & DP)  
@@ -15,7 +16,6 @@
 Build a prototype that, given a list of parcels and delivery points, generates an ordered delivery route and an optimized packing plan. The solution integrates **Sorting**, **Dynamic Programming**, **Graph Algorithms (Dijkstra)**, and **Approximation Techniques (Nearest-Neighbor TSP)** to simulate an intelligent courier planning system.
 
 ---
-
 ## 🏗️ Phase 1: System Architecture & Design
 The system processes data in a 4-step pipeline:
 1. **Input:** Parcels (ID, weight, priority, deadline, destination) and a Graph (delivery points).
