@@ -2,7 +2,7 @@
 
 **Course:** Design & Analysis of Algorithms (ETCCDA302)  
 **Program:** B.Tech CSE & Specializations, K.R. Mangalam University, Gurugram  
-**Faculty:** Ruchika Bhakar 
+**Faculty:** Dr. Ruchika Bhakar 
 **Team Members:**  
 - Adarsh Anand - 2501730393 (Project Lead, Phase 1 & 5)  
 - Rahul Kumar - 2501730394 (Phase 2: Sorting & DP)  
